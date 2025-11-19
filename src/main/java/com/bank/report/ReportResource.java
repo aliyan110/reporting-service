@@ -21,7 +21,7 @@ public class ReportResource {
     @Produces("application/pdf")
     public Response generatePdf(@PathParam("accountId") String accountId) {
 
-        System.out.println("account in:---------------------------------------------"+accountId);
+        System.out.println("account in:---------"+accountId);
         StatementDTO st = statementService.generateStatement(accountId);
         byte[] pdf = pdfService.generatePdf(st);
 
